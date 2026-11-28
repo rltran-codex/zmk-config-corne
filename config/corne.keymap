@@ -211,11 +211,6 @@
     combos {
         compatible = "zmk,combos";
 
-        escape {
-            bindings = <&kp ESCAPE>;
-            key-positions = <13 17>;
-        };
-
         perc {
             bindings = <&kp PERCENT>;
             key-positions = <5 17>;
@@ -374,7 +369,7 @@
 &none      &mkp RCLK       &mmv MOVE_UP    &trans           &msc SCRL_UP    &trans    &vscode_left_editor  &vscode_right_editor  &trans       &trans  &kp F5   &kp F10
 &none      &mmv MOVE_LEFT  &mmv MOVE_DOWN  &mmv MOVE_RIGHT  &msc SCRL_DOWN  &trans    &trans               &trans                &trans       &trans  &kp F11  &kp F12
 &mkp LCLK  &trans          &trans          &trans           &trans          &trans    &trans               &trans                &trans       &trans  &kp F9   &trans
-                                           &kp INS          &trans          &trans    &trans               &clip_history         &powershell
+                                           &kp INS          &trans          &trans    &kp CLCK             &clip_history         &powershell
             >;
         };
 
